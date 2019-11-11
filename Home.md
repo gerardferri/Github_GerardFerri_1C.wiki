@@ -1,6 +1,6 @@
 
 
-[Tabla Comparativa](Tabla)
+
 # BLENDER
 
 ## 1 Blender es multi plataforma.
@@ -56,6 +56,8 @@ A diferencia de 3dsmax, en Blender puedes usar el lenguaje estándar Phyton para
 Este es el último punto lo he dejado para el final. Se arranca siempre como principal ventaja que incita a probar Blender. Pero realmente hay muchas otras que importan sin las que este software sería inútil. El nivel de calidad profesional es un punto que va a la par e indispensable.
 
 Puedes descargar desde cualquier sitio Blender para cualquier uso, sea educativo, una conferencia o un proyecto comercial con fines lucrativos. Su licencia no se ha de renovar con cada actualización y pagar por ello.
+
+[Tabla Comparativa](Tabla)
 
 [Link de la pagina oficial de Blender](https://www.blender.org/)
 
