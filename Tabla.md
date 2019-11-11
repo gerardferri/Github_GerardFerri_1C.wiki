@@ -4,4 +4,3 @@
 | Free     | Maya is licensed software.   |   Max is licensed software. |
 | Mostly fit for small start-ups, into 3D animation and visual effects. | Large production studios mostly prefer Maya.    |    Max is mostly handy for games development and architecture designs. |
 
-[home](volver)
