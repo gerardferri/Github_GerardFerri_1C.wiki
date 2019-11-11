@@ -40,11 +40,7 @@ La condición de software tipo “opensource” permite la implementación de nu
 
 Existe una comunidad de desarrolladores internacional muy activa a nivel global. Esto está bien supervisado por la Blenderfoundation con lo que se favorece el aporte de ideas novedosas de calidad.
 
-Ejemplo de ello las “ramas” de desarrollo en Google summer code.
 
-infografia blender
-
-http://code.blender.org
 
 ## 6º Respuesta a los reportes de bugs y propuestas de mejoras.
 
@@ -60,9 +56,7 @@ De hecho existen iniciativas promovidas como esta para mejorar el interface que 
 
 A diferencia de 3dsmax, en Blender puedes usar el lenguaje estándar Phyton para acceder a cualquier funcionalidad del programa. Programar cualquier funcionalidad o plugin (addon). Si eres programador o desarrollador con phyton crear herramientas en Blender no se diferencia tanto de hacerlo para Maya o XSI.
 
-Ejemplo de trabajo desarrollado por Pablo Vázquez.
 
-http://pablovazquez.org/amaranth
 
 ## 8 Blender es libre para uso comercial.
 
