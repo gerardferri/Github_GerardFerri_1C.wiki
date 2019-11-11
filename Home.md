@@ -1,8 +1,6 @@
 
-
-
 # BLENDER
-
+![imagenblender](https://ih0.redbubble.net/image.506191940.9514/poster,840x830,f8f8f8-pad,750x1000,f8f8f8.u2.jpg)
 ## 1 Blender es multi plataforma.
 
 Existe una versión nativa para cada uno de los principales sistemas operativos. Windows, Mac OS y Linux. Funciona excelente en las 3 plataformas y no dependes del sistema.
