@@ -1,6 +1,6 @@
 
 
-[nombrepagina](loquesevaaver)
+[Tabla Comparativa](Tabla Comparativa)
 # BLENDER
 
 ## 1 Blender es multi plataforma.
