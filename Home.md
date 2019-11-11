@@ -1,6 +1,6 @@
 
 
-[Tabla Comparativa](Tdwasd)
+[Tabla Comparativa](Tabla)
 # BLENDER
 
 ## 1 Blender es multi plataforma.
