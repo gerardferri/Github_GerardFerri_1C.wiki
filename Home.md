@@ -33,7 +33,7 @@ Existe una comunidad de desarrolladores internacional muy activa a nivel global.
 
 
 
-## 6º Respuesta a los reportes de bugs y propuestas de mejoras.
+## 6 Respuesta a los reportes de bugs y propuestas de mejoras.
 
 Hay un acceso a los desarrolladores mucho más directo. Si estás en medio de una producción y encuentras un bug, muchas veces el reporte es atendido e incluso solucionado en unas horas durante el mismo día. La respuesta es bastante inmediata.
 
